@@ -36,3 +36,5 @@ Python, C++, Go, SQL · PyTorch, Triton, CUDA Graphs, vLLM · FastAPI, gRPC, Kaf
 
 ## Contact
 
+
+[LinkedIn](https://www.linkedin.com/in/augustinefrimp)
