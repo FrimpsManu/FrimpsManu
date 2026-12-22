@@ -1,5 +1,5 @@
 <p align="center">
-  <img src="assets/banner-v2.svg" alt="Augustine Manu-Frimpong: LLM inference, ML systems, reliable AI" width="100%">
+  <img src="assets/banner-v3.svg" alt="Augustine Manu-Frimpong: LLM inference, ML systems, reliable AI" width="100%">
 </p>
 
 <p align="center">

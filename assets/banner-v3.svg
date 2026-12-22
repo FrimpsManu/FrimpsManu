@@ -9,8 +9,7 @@
   <text x="64" y="238" font-family="Segoe UI, Helvetica Neue, Helvetica, Arial, sans-serif" font-size="18" fill="#8B949E">Computer Science + Mathematics at Grambling State University</text>
 
   <!-- right: a paged KV cache, blocks filling as tokens arrive -->
-  <g transform="translate(830 62)">
-    <text x="0" y="0" font-family="SFMono-Regular, Consolas, Menlo, monospace" font-size="13" fill="#8B949E">kv_cache.blocks</text>
+  <g transform="translate(830 70)">
     <g transform="translate(0 16)">
       <!-- row 1: full -->
       <rect x="0"   y="0" width="34" height="26" rx="4" fill="#4DB6AC" fill-opacity="0.95"/>
@@ -49,6 +48,5 @@
       <rect x="240" y="102" width="34" height="26" rx="4" fill="none" stroke="#30363D"/>
       <rect x="280" y="102" width="34" height="26" rx="4" fill="none" stroke="#30363D"/>
     </g>
-    <text x="0" y="170" font-family="SFMono-Regular, Consolas, Menlo, monospace" font-size="13" fill="#8B949E">98–100% of vLLM goodput</text>
   </g>
 </svg>
