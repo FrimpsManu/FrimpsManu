@@ -6,7 +6,7 @@
   <text x="64" y="128" font-family="Segoe UI, Helvetica Neue, Helvetica, Arial, sans-serif" font-size="50" font-weight="700" fill="#E6EDF3">Augustine Manu-Frimpong</text>
   <rect x="64" y="152" width="64" height="4" rx="2" fill="#4DB6AC"/>
   <text x="64" y="200" font-family="Segoe UI, Helvetica Neue, Helvetica, Arial, sans-serif" font-size="24" fill="#4DB6AC">LLM inference  ·  ML systems  ·  reliable AI</text>
-  <text x="64" y="238" font-family="Segoe UI, Helvetica Neue, Helvetica, Arial, sans-serif" font-size="18" fill="#8B949E">CS + Math at Grambling State  ·  ex-LinkedIn, AfterQuery (YC), eBay</text>
+  <text x="64" y="238" font-family="Segoe UI, Helvetica Neue, Helvetica, Arial, sans-serif" font-size="18" fill="#8B949E">Computer Science + Mathematics at Grambling State University</text>
 
   <!-- right: a paged KV cache, blocks filling as tokens arrive -->
   <g transform="translate(830 62)">
