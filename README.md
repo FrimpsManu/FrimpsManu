@@ -3,7 +3,6 @@
 </p>
 
 <p align="center">
-  <a href="mailto:augustinemanu2023@gmail.com"><img src="https://img.shields.io/badge/Email-augustinemanu2023%40gmail.com-4DB6AC?style=flat-square&labelColor=0D1117" alt="Email"></a>
   <a href="https://www.linkedin.com/in/augustinefrimp"><img src="https://img.shields.io/badge/LinkedIn-augustinefrimp-4DB6AC?style=flat-square&labelColor=0D1117" alt="LinkedIn"></a>
   <a href="https://pypi.org/project/patchahead/"><img src="https://img.shields.io/badge/PyPI-patchahead-4DB6AC?style=flat-square&labelColor=0D1117" alt="PyPI"></a>
 </p>
@@ -37,4 +36,3 @@ Python, C++, Go, SQL · PyTorch, Triton, CUDA Graphs, vLLM · FastAPI, gRPC, Kaf
 
 ## Contact
 
-[augustinemanu2023@gmail.com](mailto:augustinemanu2023@gmail.com) · [LinkedIn](https://www.linkedin.com/in/augustinefrimp)
