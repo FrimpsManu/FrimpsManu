@@ -9,7 +9,7 @@
 
 I build LLM inference systems and research how to make language models cheaper to trust.
 
-Computer science with a mathematics minor at Grambling State University, graduating May 2027. Previously a software engineering intern at LinkedIn, AfterQuery (Y Combinator) and eBay, and a fellow in Jane Street's IN FOCUS program. Looking for 2027 roles in software engineering, AI infrastructure and ML systems.
+Computer science with a mathematics minor at Grambling State University, graduating May 2027. Looking for 2027 roles in software engineering, AI infrastructure and ML systems.
 
 ## Selected work
 
